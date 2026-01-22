@@ -1,0 +1,9 @@
+Название функции	Количество вводимых параметров	Типы вводимых параметров	Тип возвращаемого зачения	
+print	2	bool, long float	float	
+print	1	bool	double	
+scan	2	bool, long float	int	
+print	2	bool, long float	float	
+print	1	bool	double	
+scan	2	bool, long float	int	
+sdsd	2	sdasd, fsdg	asdasd	
+test1	2	bla, blabla	e	

@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 457: Line is indented, but the preceding play music statement statement does not expect a block. Please check this line's indentation.
+    xalign
+    ^
+
+Ren'Py Version: Ren'Py 8.0.3.22090809
+Mon Jul 17 21:14:06 2023

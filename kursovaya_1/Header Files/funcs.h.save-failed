@@ -1,0 +1,15 @@
+#pragma once
+
+#include "../Source Files/funcs.c"
+
+void read_title();
+void Uvx(int n, double * t, double * Uvx_array);
+
+void form_t(double t_1,double t_2, int n, double * t);
+
+void Uvix(double * Uvix_array, double * Uvx_array, int n);
+
+void output_result(double * t, double * Uvx_array, double * Uvix_array, int n);
+
+double params(double * U, int n, double h, double k);
+//#endif

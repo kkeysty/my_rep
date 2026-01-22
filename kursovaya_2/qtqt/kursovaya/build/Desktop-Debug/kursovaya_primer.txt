@@ -1,0 +1,7 @@
+Название функции	Количество вводимых параметров	Типы вводимых параметров	Тип возвращаемого зачения	
+func_table	2	char *, int	void	
+part_of_table	2	Function*, int	void	
+setupUI	1		void	
+calculate	2	int, int	float	
+memory_alloc	1	char *	char *	
+break	0		void	
